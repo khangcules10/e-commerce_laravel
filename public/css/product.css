@@ -1,0 +1,207 @@
+
+/* shop-details */
+.shop-details-area {
+    padding: 120px 0;
+    background-color: #fff2d7;
+}
+
+.shop-details-images-wrap .nav-tabs {
+    border-bottom: none;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.shop-details-images-wrap .nav-tabs .nav-link {
+    margin-bottom: 0;
+    background: transparent;
+    border: none;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    padding: 0;
+}
+
+.shop-details-images-wrap .nav-tabs .nav-link img {
+    border: 1px solid #dcd6cf;
+    border-radius: 4px;
+    width: 120px;
+    height: 120px;
+}
+
+.shop-details-images-wrap .tab-pane img {
+    border-radius: 6px;
+    width: 500px;
+    height: 500px;
+}
+
+.shop-details-content {
+    margin-left: 35px;
+}
+.shop-details-content > .title {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+.shop-details-content .review-wrap {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+.shop-details-content .review-wrap .rating {
+    display: flex;
+    align-items: center;
+    font-size: 10px;
+    color: var(--tg-heading-font-color);
+    gap: 3px;
+}
+.shop-details-content .review-wrap span {
+    font-size: 14px;
+    margin-left: 10px;
+}
+.shop-details-content .price {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.product-count-wrap {
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+.product-count-wrap .title {
+    font-size: 15px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 10px;
+}
+.product-count-wrap .coming-time {
+    display: inline-flex;
+    background: #f7f4ef;
+    padding: 20px 25px;
+    border: 1px solid #f4dad3;
+    border-radius: 6px;
+    gap: 20px;
+    min-width: 380px;
+}
+
+.shop-details-content > p {
+    margin-bottom: 30px;
+}
+.shop-details-qty {
+    margin-bottom: 20px;
+}
+.shop-details-qty .title {
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    display: block;
+}
+.shop-details-content .cart-plus-minus {
+    position: relative;
+    width: 150px;
+}
+.shop-details-content .cart-plus-minus input {
+    width: 100%;
+    background: transparent;
+    border: 1px solid #e0e0e1;
+    padding: 7px 50px;
+    font-size: 15px;
+    font-weight: 700;
+    color: rgb(42 21 16 / 79%);
+    text-align: center;
+    border-radius: 0;
+}
+
+.shop-details-content .cart-plus-minus .inc.button {
+    left: auto;
+    right: 0;
+    border-right: none;
+    border-left: 1px solid #e0e0e1;
+}
+
+.shop-details-content .cart-plus-minus .button {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 45px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    cursor: pointer;
+    z-index: 1;
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--tg-secondary-color);
+    user-select: none;
+    transition: .3s linear;
+    border-right: 1px solid #e0e0e1;
+}
+
+.shop-details-qty-inner {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.shop-details-qty-inner .add-to-cart{
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    border: 2px solid #9a563a;
+    padding: 8px 30px;
+    color: #9a563a;
+    background-color: #fff2d7;
+}
+.shop-details-qty-inner .add-to-cart:hover {
+    color: #fff2d7;
+    background-color: #9a563a;
+    transition: 0.3s
+}
+.shop-details-content .buy-btn {
+    display: block;
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 14px;
+    color: var(--tg-white);
+    padding: 9px 20px;
+    margin-bottom: 25px;
+    border: solid;
+}
+
+.product-desc-wrap {
+    margin-top: 60px;
+}
+
+.payment-method-wrap .title {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.product-desc-wrap .nav-tabs {
+    position: relative;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    gap: 15px 50px;
+}
+.product-desc-wrap .nav-tabs .nav-item {
+    position: relative;
+}
+.product-desc-wrap .nav-tabs .nav-item::before {
+    content: "";
+    position: absolute;
+    right: -30px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 10px;
+    height: 1px;
+    background: #9a563a;
+}
+

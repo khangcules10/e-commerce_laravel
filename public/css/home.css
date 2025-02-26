@@ -1,0 +1,260 @@
+/* ============== starter section ============ */
+.starter-section {
+    background: #fff2d7;
+    padding-top: 90px;
+}
+
+.starter__link a{
+    text-align: center;
+    padding: 16px;
+    font-size: 26px;
+    color: #743014;
+}
+
+.starter__title {
+    font-family: "Pacifico", cursive;
+    font-size: xxx-large;
+}
+
+.starter__description {
+    font-family: "Mona Sans", sans-serif;
+    padding: 16px;
+    font-size: large;
+    margin-bottom: 30px;
+}
+
+.starter__button {
+    text-decoration: none;
+    color: #FFF2D7;
+    background-color: #743014;
+    padding: 16px 20px;
+    border-radius: 50px;
+    transition: box-shadow .4s;
+    align-self: start;
+}
+
+.starter__button:hover {
+    box-shadow: 0 8px 24px #743014;
+}
+
+@media (max-width: 992px) {
+    .starter__link a {
+        display: none;
+    }
+
+    .starter__title,
+    .starter__description {
+        text-align: center;
+    }
+    .starter__button {
+        align-self: center;
+    }
+}
+/* ================ new products ================ */
+.new-products-area {
+    padding: 20px;
+    background-color: #fff2d7;
+}
+
+.new-products-item {
+    display: flex;
+    font-family: "Mona Sans", sans-serif;
+    background: #fff;
+    box-shadow: 0px 0px 13.92px 2.08px rgba(187, 177, 177, 0.29);
+    border-radius: 8px;
+    padding: 30px 45px 30px 45px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.new-products-item:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.new-products-content {
+    width: 45%;
+    flex: 0 0 auto;
+}
+
+.new-products-content > span {
+    display: block;
+    text-transform: uppercase;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.new-products-content .title a {
+    font-size: 24px;
+    text-transform: uppercase;
+    color: #743014;
+}
+.new-products-content p {
+    margin-bottom: 20px;
+    font-size: 13px;
+    color: #818080;
+    text-transform: uppercase;
+}
+.new-products-content .price {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+.new-products-img {
+    flex-grow: 1;
+    text-align: right;
+    position: relative;
+}
+.new-products-img img {
+    width: 90%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.blink {
+    -webkit-animation: my 700ms infinite;
+    -moz-animation: my 700ms infinite; 
+    -o-animation: my 700ms infinite; 
+    animation: my 700ms infinite;
+  }
+
+@-webkit-keyframes my {
+    0% {
+      color: #ff0505;
+    } 
+    50% {
+      color: #fff;
+    } 
+    100% {
+      color: #e20c0c;
+    } 
+}
+
+@-moz-keyframes my { 
+    0% {
+      color: #ea2e11;
+    } 
+    50% {
+      color: #fff;
+    }
+    100% {
+      color: #f09e07;
+    } 
+}
+
+@-o-keyframes my { 
+    0% {
+      color: #fb4b06;
+    } 
+    50% {
+      color: #fff;
+    } 
+    100% {
+      color: #f44c04;
+    } 
+}
+
+@keyframes my { 
+     0% {
+      color: #ff0000;
+    } 
+    50% {
+      color: #fff;
+    }
+    100% {
+      color: #4e0505;
+    } 
+}
+
+/* ================ sale food =============== */
+
+.sale-food {
+    background: #fff2d7;
+}
+
+.sale-food h2 {
+    font-family: "Pacifico", cursive;
+    letter-spacing: 3px;
+    font-size: 35px;
+}
+
+.wrapper {
+    padding-top: 8.25rem;
+    padding-bottom: 8.25rem;
+}
+
+.main-btn {
+    display: inline-block;
+    padding: 0.625rem 1.875rem;
+    line-height: 1.5625rem;
+    background-color: #fff2d7;
+    color: #743014;
+    border: solid;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    transition: all .4s ease-out 0s;
+  }
+
+.main-btn:hover {
+    background-color: #743014;
+    color: #fff2d7;
+}
+
+.sale-food .card{
+    border:none;
+    background-color: transparent;
+    font-family: "Mona Sans", sans-serif;
+    border-radius: 0.9375rem;
+}
+
+.sale-food .card img{
+    border-radius: 0.9375rem;
+    object-fit: cover;
+}
+
+.sale-food .card span{
+    display:block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #743014;
+    padding-bottom:1rem;
+    border-bottom:0.0625rem solid #eee;
+}
+
+.sale-food .card span del{
+    color: grey;
+    margin-left:0.5rem;
+    font-size: 1.25rem;
+}
+
+.newslettar {
+    background-color: #fff2d7;
+}
+
+.newsletter{
+    width:55%;
+    margin:0 auto;
+}
+.newsletter .form-control{
+    height:3.225rem;
+    padding:0 1.25rem;
+    font-size: 0.875rem; 
+    width:100%;
+    border-radius: 0;
+    background:transparent;
+    font-weight: 700;
+    border: solid;
+}
+.newsletter .form-control:hover,
+.newsletter .form-control:focus{
+    outline:none;
+    box-shadow: none;
+    border-color:var(--primary-color);
+}
+  

@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Cookie&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cookie&family=Mona+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+a {
+    text-decoration: none;
+}
+
+.logo {
+    font-family: "Cookie", cursive;
+    text-decoration: none;
+    color: #743014;
+    font-size: 45px;
+}
+
+header {
+    background-color: #fff2d7;
+    z-index: 1000;
+}
+
+.header-shop-cart a {
+    position: relative;
+    display: block;
+    padding: 0 15px 0 0;
+}
+.header-shop-cart a span {
+    font-size: 14px;
+    font-weight: 400;
+    font-family: var(--tg-heading-font-family);
+    background: var(--tg-primary-color);
+    padding: 2px 2px 5px;
+    line-height: 0.9;
+    border-radius: 50%;
+    position: absolute;
+    top: -7px;
+    right: 0;
+    min-width: 20px;
+    min-height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--tg-white);
+}
+
+
+li.nav-item.px-3.py-1.py-lg-4 a {
+    color: #743014;
+    position: relative;
+} 
+
+.nav-link {
+    font-family: "Mona Sans", sans-serif;
+    font-weight: 600;
+}
+
+.nav-link-after::after {
+    content: '';
+    width: 0;
+    height: 3px;
+    background-color: #743014;
+    position: absolute;
+    left: 0;
+    bottom: -.025rem;
+    transition: width .4s;
+}
+
+.nav-link-after:hover::after {
+    width: 60%;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.dropdown>.dropdown-menu {
+    background-color: #fff;
+    border: none;
+    border-radius: 0;
+}
+
+.fa-bars-staggered {
+    font-size: 1.5rem;
+    color: #743014;
+}
+
+.fa-circle-xmark {
+    font-size: 2rem;
+    color: #743014;
+}
+
+@media (min-width: 992px) {
+    .dropdown>.dropdown-menu {
+        visibility: hidden;
+        opacity: 0;
+        top: 100%;
+        display: block;
+        transition: all 0.1s ease-out;
+    }
+    .dropdown:hover>.dropdown-menu{
+        padding: 20px 0;
+        display: block;
+        visibility: visible;
+        opacity: 1;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .dropdown-item:hover {
+        color: #fff;
+        background-color: #000;
+    }
+}
+
+/* 
+.footer {
+    display: flex;
+    position: relative;
+    justify-content: space-around;
+    gap: 3.5rem;
+    background: #1a242f;
+}
+.footer-content h4{
+    color: #fff;
+    margin-bottom: 1.5rem;
+    font-size: 20px;
+}
+.footer-content li{
+    margin-bottom: 16px;
+    
+}
+.footer-content li a{
+    display: block;
+    color: #d6d6d6;
+    font-size: 15px;
+    font-weight: 100;
+    transition: all .40s ease;
+}
+.footer-content li a:hover{
+transform: translateY(-3px)
+translateX(-5px);
+color: #fff;
+}
+.footer-content p{
+    color: #d6d6d6;
+    font-size: 16px;
+    line-height: 30px;
+    margin: 20px 0;
+}
+.icon a{
+    display: inline-block;
+    font-style: 22px;
+    
+    margin-right: 17px;
+    transition: all .40s ease;
+    font-size: 30px; 
+    color: #000; 
+
+}
+.icon a:hover{
+    color: #22242f;
+    transform: translateY(-5px);     
+} */
+
+.footer{
+    background: #743014;
+  }
+.footer .footer-link{
+    font-size:1rem;
+    color:#fff2d7;
+    padding:0 1.875rem;
+    font-family: "Mona Sans", cursive;
+}
+
+.footer a i{
+    font-size: 1.5rem;
+    color:#fff2d7;
+    padding:0 1rem;
+}
+

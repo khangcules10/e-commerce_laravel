@@ -1,0 +1,14 @@
+/* Thiết lập video quảng cáo */
+.video-advertisement {
+    position: relative;
+    width: 100%;
+    height: 700px; /* Điều chỉnh chiều cao của video */
+    
+    overflow: hidden; /* Ẩn phần video tràn ra ngoài */
+}
+
+.video-banner {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Bao phủ toàn bộ khu vực mà không bị méo */
+}
