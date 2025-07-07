@@ -7,7 +7,7 @@
 
 @section('main')
     <section class="profile">
-        <h3 class="profile-title text-center">Đổi mật khẩu</h3>
+        <h3 class="profile-title text-center">Đổi mật khẩu</h3> {{-- chao ban --}}
         <div class="col-lg-12 d-flex justify-content-center">
             <form action="" method="POST">
                 @csrf
